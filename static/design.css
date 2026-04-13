@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f9ff;
+    color: #0f172a;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.container-center {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #cbd5f5;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #06b6d4;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0891b2;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #0ea5e9;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    background: white;
+    color: #0ea5e9;
+}
+
+.sidebar .bottom {
+    margin-top: auto;
+}
+
+/* Chat Area */
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 60%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.user {
+    background: #06b6d4;
+    color: white;
+    margin-left: auto;
+}
+
+.bot {
+    background: #e0f2fe;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.input-area input {
+    flex: 1;
+}
+
+.input-area button {
+    width: auto;
+    margin-left: 10px;
+}
+
+/* Upload box */
+.upload-box {
+    border: 2px dashed white;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+.message.bot {
+    background: #e0f2fe;
+    padding: 12px;
+    border-radius: 10px;
+    line-height: 1.6;
+    font-size: 14px;
+}
